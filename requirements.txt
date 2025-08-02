@@ -1,0 +1,6 @@
+transformers==4.41.1
+sentencepiece
+faiss-cpu
+streamlit==1.35.0
+sentence-transformers
+numpy
